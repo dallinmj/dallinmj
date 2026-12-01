@@ -1,6 +1,6 @@
 # Hi, I’m Dallin
 
-I study computer science with an emphasis in machine learning at BYU. My research there focuses on evaluating language models and extracting data from historical documents. I also build [Red Scribe](#red-scribe) at Red Compass Health and co-founded [Argus Home](#argus-home), a stove-safety startup.
+I study computer science with an emphasis in machine learning at BYU. My research focuses on evaluating language models and extracting data from historical documents. I also build [Red Scribe](#red-scribe) at Red Compass Health and co-founded [Argus Home](#argus-home), a stove-safety startup.
 
 [Résumé (PDF)](assets/Dallin_Jacobs_Resume_Grad.pdf) · [LinkedIn](https://www.linkedin.com/in/dallin-jacobs-byu/) · [Email](mailto:dallin62@byu.edu)
 
